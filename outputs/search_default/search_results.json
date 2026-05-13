@@ -1,0 +1,162 @@
+[
+  {
+    "trial": 3,
+    "learning_rate": 0.02,
+    "hidden_dim": 64,
+    "weight_decay": 0.0005,
+    "activation": "relu",
+    "best_epoch": 8,
+    "best_val_accuracy": 0.4812345679012346,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_003/best_model.npz"
+  },
+  {
+    "trial": 4,
+    "learning_rate": 0.02,
+    "hidden_dim": 64,
+    "weight_decay": 0.0005,
+    "activation": "tanh",
+    "best_epoch": 8,
+    "best_val_accuracy": 0.4777777777777778,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_004/best_model.npz"
+  },
+  {
+    "trial": 5,
+    "learning_rate": 0.02,
+    "hidden_dim": 128,
+    "weight_decay": 0.0001,
+    "activation": "relu",
+    "best_epoch": 6,
+    "best_val_accuracy": 0.47160493827160493,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_005/best_model.npz"
+  },
+  {
+    "trial": 15,
+    "learning_rate": 0.05,
+    "hidden_dim": 128,
+    "weight_decay": 0.0005,
+    "activation": "relu",
+    "best_epoch": 8,
+    "best_val_accuracy": 0.47012345679012346,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_015/best_model.npz"
+  },
+  {
+    "trial": 16,
+    "learning_rate": 0.05,
+    "hidden_dim": 128,
+    "weight_decay": 0.0005,
+    "activation": "tanh",
+    "best_epoch": 7,
+    "best_val_accuracy": 0.4669135802469136,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_016/best_model.npz"
+  },
+  {
+    "trial": 6,
+    "learning_rate": 0.02,
+    "hidden_dim": 128,
+    "weight_decay": 0.0001,
+    "activation": "tanh",
+    "best_epoch": 6,
+    "best_val_accuracy": 0.465679012345679,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_006/best_model.npz"
+  },
+  {
+    "trial": 2,
+    "learning_rate": 0.02,
+    "hidden_dim": 64,
+    "weight_decay": 0.0001,
+    "activation": "tanh",
+    "best_epoch": 8,
+    "best_val_accuracy": 0.46271604938271604,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_002/best_model.npz"
+  },
+  {
+    "trial": 12,
+    "learning_rate": 0.05,
+    "hidden_dim": 64,
+    "weight_decay": 0.0005,
+    "activation": "tanh",
+    "best_epoch": 8,
+    "best_val_accuracy": 0.4560493827160494,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_012/best_model.npz"
+  },
+  {
+    "trial": 8,
+    "learning_rate": 0.02,
+    "hidden_dim": 128,
+    "weight_decay": 0.0005,
+    "activation": "tanh",
+    "best_epoch": 6,
+    "best_val_accuracy": 0.4479012345679012,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_008/best_model.npz"
+  },
+  {
+    "trial": 10,
+    "learning_rate": 0.05,
+    "hidden_dim": 64,
+    "weight_decay": 0.0001,
+    "activation": "tanh",
+    "best_epoch": 8,
+    "best_val_accuracy": 0.44592592592592595,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_010/best_model.npz"
+  },
+  {
+    "trial": 1,
+    "learning_rate": 0.02,
+    "hidden_dim": 64,
+    "weight_decay": 0.0001,
+    "activation": "relu",
+    "best_epoch": 5,
+    "best_val_accuracy": 0.4444444444444444,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_001/best_model.npz"
+  },
+  {
+    "trial": 7,
+    "learning_rate": 0.02,
+    "hidden_dim": 128,
+    "weight_decay": 0.0005,
+    "activation": "relu",
+    "best_epoch": 7,
+    "best_val_accuracy": 0.44246913580246916,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_007/best_model.npz"
+  },
+  {
+    "trial": 14,
+    "learning_rate": 0.05,
+    "hidden_dim": 128,
+    "weight_decay": 0.0001,
+    "activation": "tanh",
+    "best_epoch": 8,
+    "best_val_accuracy": 0.43777777777777777,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_014/best_model.npz"
+  },
+  {
+    "trial": 9,
+    "learning_rate": 0.05,
+    "hidden_dim": 64,
+    "weight_decay": 0.0001,
+    "activation": "relu",
+    "best_epoch": 5,
+    "best_val_accuracy": 0.43209876543209874,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_009/best_model.npz"
+  },
+  {
+    "trial": 13,
+    "learning_rate": 0.05,
+    "hidden_dim": 128,
+    "weight_decay": 0.0001,
+    "activation": "relu",
+    "best_epoch": 7,
+    "best_val_accuracy": 0.4202469135802469,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_013/best_model.npz"
+  },
+  {
+    "trial": 11,
+    "learning_rate": 0.05,
+    "hidden_dim": 64,
+    "weight_decay": 0.0005,
+    "activation": "relu",
+    "best_epoch": 7,
+    "best_val_accuracy": 0.38049382716049385,
+    "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_011/best_model.npz"
+  }
+]

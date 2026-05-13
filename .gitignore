@@ -1,0 +1,44 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual environments and local package metadata
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+dist/
+build/
+
+# Local environment files
+.env
+.env.*
+
+# Dataset: keep the repo lightweight; download/place it locally as EuroSAT_RGB/
+EuroSAT_RGB/
+
+# Temporary smoke-test artifacts
+outputs/*_smoke/
+outputs/*smoke*/
+outputs/report/*smoke*
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*.swp
+
+# Notebook checkpoints
+.ipynb_checkpoints/

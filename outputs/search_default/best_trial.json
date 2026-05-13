@@ -1,0 +1,10 @@
+{
+  "trial": 3,
+  "learning_rate": 0.02,
+  "hidden_dim": 64,
+  "weight_decay": 0.0005,
+  "activation": "relu",
+  "best_epoch": 8,
+  "best_val_accuracy": 0.4812345679012346,
+  "checkpoint": "/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_003/best_model.npz"
+}

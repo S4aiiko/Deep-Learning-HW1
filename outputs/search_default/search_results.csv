@@ -1,0 +1,17 @@
+trial,learning_rate,hidden_dim,weight_decay,activation,best_epoch,best_val_accuracy,checkpoint
+3,0.02,64,0.0005,relu,8,0.4812345679012346,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_003/best_model.npz
+4,0.02,64,0.0005,tanh,8,0.4777777777777778,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_004/best_model.npz
+5,0.02,128,0.0001,relu,6,0.47160493827160493,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_005/best_model.npz
+15,0.05,128,0.0005,relu,8,0.47012345679012346,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_015/best_model.npz
+16,0.05,128,0.0005,tanh,7,0.4669135802469136,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_016/best_model.npz
+6,0.02,128,0.0001,tanh,6,0.465679012345679,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_006/best_model.npz
+2,0.02,64,0.0001,tanh,8,0.46271604938271604,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_002/best_model.npz
+12,0.05,64,0.0005,tanh,8,0.4560493827160494,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_012/best_model.npz
+8,0.02,128,0.0005,tanh,6,0.4479012345679012,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_008/best_model.npz
+10,0.05,64,0.0001,tanh,8,0.44592592592592595,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_010/best_model.npz
+1,0.02,64,0.0001,relu,5,0.4444444444444444,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_001/best_model.npz
+7,0.02,128,0.0005,relu,7,0.44246913580246916,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_007/best_model.npz
+14,0.05,128,0.0001,tanh,8,0.43777777777777777,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_014/best_model.npz
+9,0.05,64,0.0001,relu,5,0.43209876543209874,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_009/best_model.npz
+13,0.05,128,0.0001,relu,7,0.4202469135802469,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_013/best_model.npz
+11,0.05,64,0.0005,relu,7,0.38049382716049385,/Users/Zhuanz/Documents/hw1/outputs/search_default/trial_011/best_model.npz

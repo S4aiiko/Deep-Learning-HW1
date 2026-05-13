@@ -1,0 +1,11 @@
+Class,Test Samples,Correct,Accuracy
+AnnualCrop,450,292,64.89%
+Forest,450,380,84.44%
+HerbaceousVegetation,450,249,55.33%
+Highway,375,96,25.60%
+Industrial,375,315,84.00%
+Pasture,300,242,80.67%
+PermanentCrop,375,80,21.33%
+Residential,450,264,58.67%
+River,375,221,58.93%
+SeaLake,450,274,60.89%
